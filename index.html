@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Activity 11 - JS Loops</title>
+    <script src="script1.js"></script>
+</head>
+
+<body style="margin:0; font-family:Arial, sans-serif; background:#f5f5f5;">
+
+    <h2 style="text-align:center; color:#111; padding:20px;">
+        JavaScript Loops
+    </h2>
+
+    <div style="
+        display:flex;
+        justify-content:center;
+        gap:20px;
+        flex-wrap:wrap;
+        padding:20px;
+    ">
+
+        <!-- FOR LOOP -->
+        <div style="
+            background:#fff;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            width:280px;
+            text-align:center;
+            border:1px solid #ddd;
+        ">
+            <h3 style="color:#000;">For Loop</h3>
+
+            <label>Enter number:</label><br>
+            <input type="number" id="forNum" style="width:90%; padding:8px; margin:8px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <label>Enter text:</label><br>
+            <input type="text" id="forText" style="width:90%; padding:8px; margin:8px 0 15px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <button onclick="runFor()" style="background:#000; color:#fff; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"
+                onmouseover="this.style.background='#333'" 
+                onmouseout="this.style.background='#000'">Show</button>
+
+            <button onclick="clearLoop('for')" style="background:#e0e0e0; color:#000; border:none; padding:8px 12px; border-radius:5px; cursor:pointer; margin-left:5px;"
+                onmouseover="this.style.background='#ccc'" 
+                onmouseout="this.style.background='#e0e0e0'">Clear</button>
+
+            <div id="forResult" style="margin-top:15px; color:#000; min-height:20px;"></div>
+        </div>
+
+        <!-- WHILE LOOP -->
+        <div style="
+            background:#fff;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            width:280px;
+            text-align:center;
+            border:1px solid #ddd;
+        ">
+            <h3 style="color:#000;">While Loop</h3>
+
+            <label>Enter number:</label><br>
+            <input type="number" id="whileNum" style="width:90%; padding:8px; margin:8px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <label>Enter text:</label><br>
+            <input type="text" id="whileText" style="width:90%; padding:8px; margin:8px 0 15px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <button onclick="runWhile()" style="background:#000; color:#fff; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"
+                onmouseover="this.style.background='#333'" 
+                onmouseout="this.style.background='#000'">Show</button>
+
+            <button onclick="clearLoop('while')" style="background:#e0e0e0; color:#000; border:none; padding:8px 12px; border-radius:5px; cursor:pointer; margin-left:5px;"
+                onmouseover="this.style.background='#ccc'" 
+                onmouseout="this.style.background='#e0e0e0'">Clear</button>
+
+            <div id="whileResult" style="margin-top:15px; color:#000; min-height:20px;"></div>
+        </div>
+
+        <!-- DO WHILE LOOP -->
+        <div style="
+            background:#fff;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            width:280px;
+            text-align:center;
+            border:1px solid #ddd;
+        ">
+            <h3 style="color:#000;">Do-While Loop</h3>
+
+            <label>Enter number:</label><br>
+            <input type="number" id="doNum" style="width:90%; padding:8px; margin:8px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <label>Enter text:</label><br>
+            <input type="text" id="doText" style="width:90%; padding:8px; margin:8px 0 15px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <button onclick="runDoWhile()" style="background:#000; color:#fff; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;"
+                onmouseover="this.style.background='#333'" 
+                onmouseout="this.style.background='#000'">Show</button>
+
+            <button onclick="clearLoop('do')" style="background:#e0e0e0; color:#000; border:none; padding:8px 12px; border-radius:5px; cursor:pointer; margin-left:5px;"
+                onmouseover="this.style.background='#ccc'" 
+                onmouseout="this.style.background='#e0e0e0'">Clear</button>
+
+            <div id="doResult" style="margin-top:15px; color:#000; min-height:20px;"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
